@@ -80,7 +80,7 @@
 
     /* Topographic Contour Background */
     .topo-pattern {
-      background-image: url("data:image/svg+xml,%3Csvg width='600' height='600' viewBox='0 0 600 600' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23F4F1EA' stroke-opacity='0.035' stroke-width='1'%3E%3Cpath d='M0 120 C 150 80, 220 200, 360 150 C 480 110, 520 40, 600 90'/%3E%3Cpath d='M0 240 C 130 290, 260 160, 410 230 C 510 275, 550 200, 600 220'/%3E%3Cpath d='M0 380 C 180 320, 240 460, 390 410 C 490 375, 540 450, 600 420'/%3E%3Cpath d='M0 510 C 140 550, 290 470, 440 530 C 520 560, 560 510, 600 540'/%3E%3Cellipse cx='300' cy='300' rx='220' ry='140' transform='rotate(-18 300 300)'/%3E%3Cellipse cx='300' cy='300' rx='150' ry='85' transform='rotate(-18 300 300)'/%3E%3C/g%3E%3C/svg%3E");
+      background-image: url("data:image/svg+xml,%3Csvg width='600' height='600' viewBox='0 0 600 600' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%3E%3Cpath d='M0 120 C 150 80, 220 200, 360 150 C 480 110, 520 40, 600 90'/%3E%3Cpath d='M0 240 C 130 290, 260 160, 410 230 C 510 275, 550 200, 600 220'/%3E%3Cpath d='M0 380 C 180 320, 240 460, 390 410 C 490 375, 540 450, 600 420'/%3E%3Cpath d='M0 510 C 140 550, 290 470, 440 530 C 520 560, 560 510, 600 540'/%3E%3Cellipse cx='300' cy='300' rx='220' ry='140' transform='rotate(-18 300 300)'/%3E%3Cellipse cx='300' cy='300' rx='150' ry='85' transform='rotate(-18 300 300)'/%3E%3C/g%3E%3C/svg%3E");
     }
 
     /* Custom Scrollbar */
@@ -147,16 +147,16 @@
   </header>
 
   <!-- HERO SECTION -->
-  <section id="top" class="relative min-h-[70vh] pt-16 pb-8 px-5 md:px-7 flex flex-col justify-between max-w-3xl mx-auto">
+  <section id="top" class="relative min-h-[56vh] pt-14 pb-5 px-5 md:px-7 flex flex-col justify-between max-w-3xl mx-auto">
     <!-- Top Metadata Bar -->
-    <div class="flex flex-wrap items-center justify-between gap-3 font-mono text-[11px] tracking-editorial text-muted pt-2.5 border-t hairline-border">
+    <div class="flex flex-wrap items-center justify-between gap-3 font-mono text-[11px] tracking-editorial text-muted pt-2 border-t hairline-border">
       <span class="text-agave">Genre: sierreño electrónico / neo-mexica</span>
       <span>Freq: 12-string requinto + sub-808</span>
     </div>
 
     <!-- Centerpiece: Typography + Interactive Geometric Emblem -->
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-center my-auto py-5">
-      <div class="lg:col-span-7 space-y-4 z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center my-auto py-3">
+      <div class="lg:col-span-7 space-y-2.5 z-10">
         <div class="inline-flex items-center gap-2.5 px-3 py-1 border hairline-border bg-charcoal/60">
           <span class="w-1.5 h-1.5 bg-agave rounded-full animate-pulse"></span>
           <span class="font-mono text-[10px] uppercase tracking-editorial text-alabaster/80">Debut LP "Desierto Sintético" Out Now</span>
@@ -170,13 +170,13 @@
           Acoustic 12-string requinto melancholy colliding with brutalist Berlin sub-bass, pre-Hispanic clay percussion, and desert analog synthesis.
         </p>
 
-        <div class="pt-2 flex flex-wrap items-center gap-3.5">
-          <button onclick="toggleAudioEngine()" id="heroPlayBtn" class="px-5 py-3 bg-agave text-obsidian font-mono text-xs font-bold uppercase tracking-widest hover:bg-alabaster transition-colors flex items-center gap-2">
+        <div class="pt-1 flex flex-wrap items-center gap-3">
+          <button onclick="toggleAudioEngine()" id="heroPlayBtn" class="px-4 py-2.5 bg-agave text-obsidian font-mono text-xs font-bold uppercase tracking-widest hover:bg-alabaster transition-colors flex items-center gap-2">
             <svg id="heroPlayIcon" class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
             <span id="heroPlayText">Initialize Frequency</span>
           </button>
 
-          <a href="#discography" class="px-5 py-3 border hairline-border hover:border-alabaster font-mono text-xs uppercase tracking-widest text-alabaster transition-colors">
+          <a href="#discography" class="px-4 py-2.5 border hairline-border hover:border-alabaster font-mono text-xs uppercase tracking-widest text-alabaster transition-colors">
             Explore Catalog
           </a>
         </div>
@@ -184,7 +184,7 @@
 
       <!-- Interactive Canvas: Agave Harmonic Crest -->
       <div class="lg:col-span-5 flex flex-col items-center justify-center relative">
-        <div class="relative w-full max-w-[230px] aspect-square flex items-center justify-center border hairline-border bg-charcoal/40 backdrop-blur-sm p-2.5">
+        <div class="relative w-full max-w-[180px] aspect-square flex items-center justify-center border hairline-border bg-charcoal/40 backdrop-blur-sm p-2">
           <!-- Corner Crosshairs -->
           <span class="absolute top-1.5 left-1.5 font-mono text-[10px] text-muted">+</span>
           <span class="absolute top-1.5 right-1.5 font-mono text-[10px] text-muted">+</span>
@@ -193,7 +193,7 @@
 
           <canvas id="agaveCanvas" class="w-full h-full cursor-crosshair"></canvas>
 
-          <div class="absolute bottom-2 left-2 right-2 flex justify-between font-mono text-[9px] uppercase tracking-widest text-muted pointer-events-none">
+          <div class="absolute bottom-1.5 left-2 right-2 flex justify-between font-mono text-[9px] uppercase tracking-widest text-muted pointer-events-none">
             <span>FIG 01. AGAVE HARMONIC</span>
             <span id="canvasCoords">X:00 Y:00</span>
           </div>
@@ -202,49 +202,49 @@
     </div>
 
     <!-- Bottom Scroll Cue -->
-    <div class="flex items-center justify-between font-mono text-[11px] uppercase tracking-editorial text-muted border-b hairline-border pb-2.5">
+    <div class="flex items-center justify-between font-mono text-[11px] uppercase tracking-editorial text-muted border-b hairline-border pb-2">
       <span>SCROLL TO DECONSTRUCT</span>
       <span>[ 28.6353° N, 106.0889° W ]</span>
     </div>
   </section>
 
   <!-- SECTION 01: GENRE MANIFESTO -->
-  <section id="manifesto" class="py-12 md:py-16 px-5 md:px-7 max-w-3xl mx-auto border-b hairline-border">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-7">
-      <div class="lg:col-span-4 space-y-2">
+  <section id="manifesto" class="py-7 md:py-9 px-5 md:px-7 max-w-3xl mx-auto border-b hairline-border">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+      <div class="lg:col-span-4 space-y-1.5">
         <p class="font-mono text-xs uppercase tracking-editorial text-agave">01 // SONIC IDENTITY</p>
         <h2 class="font-syne text-3xl font-bold uppercase tracking-brutal leading-none">
           Sierreño<br/>Electrónico
         </h2>
-        <p class="font-mono text-xs text-muted uppercase tracking-wider pt-1">
+        <p class="font-mono text-xs text-muted uppercase tracking-wider pt-0.5">
           [ NEO-MEXICA AVANT-GARDE ]
         </p>
       </div>
 
-      <div class="lg:col-span-8 space-y-4">
+      <div class="lg:col-span-8 space-y-3">
         <p class="font-grotesk text-lg md:text-xl font-light text-alabaster leading-snug">
           Born in the northern Sierra Madre and tempered in nocturnal warehouse systems, <span class="grayson-cursive text-3xl text-agave px-1">Grayson</span> strips regional Mexican string traditions to their raw emotional bone—then rebuilds them with modular voltage.
         </p>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-4 border-t hairline-border">
-          <div class="space-y-1.5">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 pt-3 border-t hairline-border">
+          <div class="space-y-1">
             <span class="font-mono text-xs text-agave">01.1 / STRINGS</span>
             <h3 class="font-syne text-sm font-bold uppercase">Microtonal Requinto</h3>
-            <p class="text-sm text-muted leading-relaxed">
+            <p class="text-sm text-muted leading-snug">
               Twelve-string acoustic guitar recorded with ribbon microphones and routed through granular tape delays.
             </p>
           </div>
-          <div class="space-y-1.5">
+          <div class="space-y-1">
             <span class="font-mono text-xs text-agave">01.2 / LOW END</span>
             <h3 class="font-syne text-sm font-bold uppercase">Tuba-808 Synthesis</h3>
-            <p class="text-sm text-muted leading-relaxed">
+            <p class="text-sm text-muted leading-snug">
               Replacing traditional brass bajo sexto basslines with saturated analog sine waves tuned to 42Hz desert resonance.
             </p>
           </div>
-          <div class="space-y-1.5">
+          <div class="space-y-1">
             <span class="font-mono text-xs text-agave">01.3 / RITUAL</span>
             <h3 class="font-syne text-sm font-bold uppercase">Obsidian Percussion</h3>
-            <p class="text-sm text-muted leading-relaxed">
+            <p class="text-sm text-muted leading-snug">
               Sampled Teponaztli log drums, clay ocarinas, and industrial metallic clicks synced to 6/8 waltz polyrhythms.
             </p>
           </div>
@@ -254,10 +254,10 @@
   </section>
 
   <!-- SECTION 02: INTERACTIVE SOUND ARCHITECTURE (WEB AUDIO API MIXER) -->
-  <section id="architecture" class="py-12 md:py-16 px-5 md:px-7 max-w-3xl mx-auto border-b hairline-border">
-    <div class="flex flex-col md:flex-row md:items-end justify-between mb-7 gap-3">
+  <section id="architecture" class="py-7 md:py-9 px-5 md:px-7 max-w-3xl mx-auto border-b hairline-border">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-4 gap-2">
       <div>
-        <p class="font-mono text-xs uppercase tracking-editorial text-agave mb-1.5">02 // INTERACTIVE STEM ENGINE</p>
+        <p class="font-mono text-xs uppercase tracking-editorial text-agave mb-1">02 // INTERACTIVE STEM ENGINE</p>
         <h2 class="font-syne text-3xl font-bold uppercase tracking-brutal">The Sound Architecture</h2>
       </div>
       <div class="font-mono text-xs text-muted">
@@ -265,11 +265,11 @@
       </div>
     </div>
 
-    <div class="border hairline-border bg-charcoal/60 p-4 md:p-5 space-y-4">
+    <div class="border hairline-border bg-charcoal/60 p-3.5 md:p-4 space-y-3">
       <!-- Visualizer & Transport Bar -->
-      <div class="flex flex-col md:flex-row items-center justify-between gap-4 pb-4 border-b hairline-border">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-3 pb-3 border-b hairline-border">
         <div class="flex items-center gap-3">
-          <button onclick="toggleAudioEngine()" id="labPlayBtn" class="w-10 h-10 border border-agave bg-agave/10 hover:bg-agave hover:text-obsidian text-agave flex items-center justify-center transition-all">
+          <button onclick="toggleAudioEngine()" id="labPlayBtn" class="w-9 h-9 border border-agave bg-agave/10 hover:bg-agave hover:text-obsidian text-agave flex items-center justify-center transition-all">
             <svg id="labPlayIcon" class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
           </button>
           <div>
@@ -279,13 +279,13 @@
         </div>
 
         <!-- Live Frequency Bars -->
-        <canvas id="freqCanvas" width="320" height="56" class="w-full md:w-56 h-10 border hairline-border bg-obsidian/80"></canvas>
+        <canvas id="freqCanvas" width="320" height="56" class="w-full md:w-52 h-9 border hairline-border bg-obsidian/80"></canvas>
       </div>
 
       <!-- 4 Stem Channels -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
         <!-- Stem 1 -->
-        <button onclick="toggleStem('requinto')" id="stem-requinto" class="stem-btn active text-left p-3 border hairline-border bg-obsidian/50 hover:border-alabaster/40 transition-all space-y-2">
+        <button onclick="toggleStem('requinto')" id="stem-requinto" class="stem-btn active text-left p-2.5 border hairline-border bg-obsidian/50 hover:border-alabaster/40 transition-all space-y-1.5">
           <div class="flex items-center justify-between">
             <span class="font-mono text-[10px] uppercase tracking-widest text-muted">CH 01</span>
             <span class="stem-indicator w-2 h-2 rounded-full bg-agave"></span>
@@ -294,13 +294,13 @@
             <h3 class="font-syne text-sm font-bold uppercase">12-String Requinto</h3>
             <p class="font-mono text-[11px] text-muted mt-0.5">Harmonic Pluck // D Minor</p>
           </div>
-          <div class="font-mono text-[10px] uppercase tracking-widest text-agave pt-1.5 border-t hairline-border">
+          <div class="font-mono text-[10px] uppercase tracking-widest text-agave pt-1 border-t hairline-border">
             STATUS: ACTIVE
           </div>
         </button>
 
         <!-- Stem 2 -->
-        <button onclick="toggleStem('sub808')" id="stem-sub808" class="stem-btn active text-left p-3 border hairline-border bg-obsidian/50 hover:border-alabaster/40 transition-all space-y-2">
+        <button onclick="toggleStem('sub808')" id="stem-sub808" class="stem-btn active text-left p-2.5 border hairline-border bg-obsidian/50 hover:border-alabaster/40 transition-all space-y-1.5">
           <div class="flex items-center justify-between">
             <span class="font-mono text-[10px] uppercase tracking-widest text-muted">CH 02</span>
             <span class="stem-indicator w-2 h-2 rounded-full bg-agave"></span>
@@ -309,13 +309,13 @@
             <h3 class="font-syne text-sm font-bold uppercase">Sub-Bass 808</h3>
             <p class="font-mono text-[11px] text-muted mt-0.5">Tuba Sine Glide // 42Hz</p>
           </div>
-          <div class="font-mono text-[10px] uppercase tracking-widest text-agave pt-1.5 border-t hairline-border">
+          <div class="font-mono text-[10px] uppercase tracking-widest text-agave pt-1 border-t hairline-border">
             STATUS: ACTIVE
           </div>
         </button>
 
         <!-- Stem 3 -->
-        <button onclick="toggleStem('synth')" id="stem-synth" class="stem-btn active text-left p-3 border hairline-border bg-obsidian/50 hover:border-alabaster/40 transition-all space-y-2">
+        <button onclick="toggleStem('synth')" id="stem-synth" class="stem-btn active text-left p-2.5 border hairline-border bg-obsidian/50 hover:border-alabaster/40 transition-all space-y-1.5">
           <div class="flex items-center justify-between">
             <span class="font-mono text-[10px] uppercase tracking-widest text-muted">CH 03</span>
             <span class="stem-indicator w-2 h-2 rounded-full bg-agave"></span>
@@ -324,13 +324,13 @@
             <h3 class="font-syne text-sm font-bold uppercase">Desert Synth Pad</h3>
             <p class="font-mono text-[11px] text-muted mt-0.5">Analog Tape Drift // Lowpass</p>
           </div>
-          <div class="font-mono text-[10px] uppercase tracking-widest text-agave pt-1.5 border-t hairline-border">
+          <div class="font-mono text-[10px] uppercase tracking-widest text-agave pt-1 border-t hairline-border">
             STATUS: ACTIVE
           </div>
         </button>
 
         <!-- Stem 4 -->
-        <button onclick="toggleStem('perc')" id="stem-perc" class="stem-btn active text-left p-3 border hairline-border bg-obsidian/50 hover:border-alabaster/40 transition-all space-y-2">
+        <button onclick="toggleStem('perc')" id="stem-perc" class="stem-btn active text-left p-2.5 border hairline-border bg-obsidian/50 hover:border-alabaster/40 transition-all space-y-1.5">
           <div class="flex items-center justify-between">
             <span class="font-mono text-[10px] uppercase tracking-widest text-muted">CH 04</span>
             <span class="stem-indicator w-2 h-2 rounded-full bg-agave"></span>
@@ -339,7 +339,7 @@
             <h3 class="font-syne text-sm font-bold uppercase">Obsidian Rim</h3>
             <p class="font-mono text-[11px] text-muted mt-0.5">Teponaztli + Industrial Click</p>
           </div>
-          <div class="font-mono text-[10px] uppercase tracking-widest text-agave pt-1.5 border-t hairline-border">
+          <div class="font-mono text-[10px] uppercase tracking-widest text-agave pt-1 border-t hairline-border">
             STATUS: ACTIVE
           </div>
         </button>
@@ -348,21 +348,21 @@
   </section>
 
   <!-- SECTION 03: DISCOGRAPHY -->
-  <section id="discography" class="py-12 md:py-16 px-5 md:px-7 max-w-3xl mx-auto border-b hairline-border">
-    <div class="flex flex-col md:flex-row md:items-end justify-between mb-7 gap-3">
+  <section id="discography" class="py-7 md:py-9 px-5 md:px-7 max-w-3xl mx-auto border-b hairline-border">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-4 gap-2">
       <div>
-        <p class="font-mono text-xs uppercase tracking-editorial text-agave mb-1.5">03 // ARCHIVE & RELEASES</p>
+        <p class="font-mono text-xs uppercase tracking-editorial text-agave mb-1">03 // ARCHIVE & RELEASES</p>
         <h2 class="font-syne text-3xl font-bold uppercase tracking-brutal">Selected Works</h2>
       </div>
       <p class="font-mono text-xs text-muted uppercase">PRESSED ON 180G SMOKED OBSIDIAN VINYL</p>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
       <!-- Release 1 -->
-      <article class="group border hairline-border bg-charcoal/40 p-3 flex flex-col justify-between hover:border-agave transition-colors">
+      <article class="group border hairline-border bg-charcoal/40 p-2.5 flex flex-col justify-between hover:border-agave transition-colors">
         <div>
           <!-- Custom Geometric SVG Cover Art 1 -->
-          <div class="aspect-square w-full bg-obsidian border hairline-border mb-3.5 overflow-hidden relative flex items-center justify-center">
+          <div class="aspect-square w-full bg-obsidian border hairline-border mb-2.5 overflow-hidden relative flex items-center justify-center">
             <svg viewBox="0 0 300 300" class="w-full h-full group-hover:scale-105 transition-transform duration-700">
               <rect width="300" height="300" fill="#0A0A0B"/>
               <circle cx="150" cy="150" r="110" fill="none" stroke="#F4F1EA" stroke-opacity="0.15" stroke-width="1"/>
@@ -374,26 +374,26 @@
             <span class="absolute top-2 left-2 font-mono text-[10px] bg-obsidian/90 px-2 py-0.5 border hairline-border text-alabaster">LP // 2026</span>
           </div>
 
-          <div class="flex items-center justify-between font-mono text-xs text-muted mb-1">
+          <div class="flex items-center justify-between font-mono text-xs text-muted mb-0.5">
             <span>CAT: NEO-003</span>
             <span>44:18 MIN</span>
           </div>
           <h3 class="font-syne text-lg font-bold uppercase mb-1 group-hover:text-agave transition-colors">Desierto Sintético</h3>
-          <p class="text-sm text-muted leading-relaxed mb-3.5">
+          <p class="text-sm text-muted leading-snug mb-2.5">
             11-track full-length manifesto blending Chihuahua acoustic guitar virtuosity with hypnotic dark-room basslines.
           </p>
         </div>
 
-        <button onclick="triggerTrackPreview('Desierto Sintético', 110)" class="w-full py-2 border hairline-border group-hover:border-agave font-mono text-xs uppercase tracking-widest flex items-center justify-center gap-2 hover:bg-agave hover:text-obsidian transition-all">
+        <button onclick="triggerTrackPreview('Desierto Sintético', 110)" class="w-full py-1.5 border hairline-border group-hover:border-agave font-mono text-xs uppercase tracking-widest flex items-center justify-center gap-2 hover:bg-agave hover:text-obsidian transition-all">
           <span>▶ Audition Frequencies</span>
         </button>
       </article>
 
       <!-- Release 2 -->
-      <article class="group border hairline-border bg-charcoal/40 p-3 flex flex-col justify-between hover:border-agave transition-colors">
+      <article class="group border hairline-border bg-charcoal/40 p-2.5 flex flex-col justify-between hover:border-agave transition-colors">
         <div>
           <!-- Custom Geometric SVG Cover Art 2 -->
-          <div class="aspect-square w-full bg-obsidian border hairline-border mb-3.5 overflow-hidden relative flex items-center justify-center">
+          <div class="aspect-square w-full bg-obsidian border hairline-border mb-2.5 overflow-hidden relative flex items-center justify-center">
             <svg viewBox="0 0 300 300" class="w-full h-full group-hover:scale-105 transition-transform duration-700">
               <rect width="300" height="300" fill="#0E0E10"/>
               <g stroke="#F4F1EA" stroke-opacity="0.2" stroke-width="1" fill="none">
@@ -407,26 +407,26 @@
             <span class="absolute top-2 left-2 font-mono text-[10px] bg-obsidian/90 px-2 py-0.5 border hairline-border text-alabaster">EP // 2025</span>
           </div>
 
-          <div class="flex items-center justify-between font-mono text-xs text-muted mb-1">
+          <div class="flex items-center justify-between font-mono text-xs text-muted mb-0.5">
             <span>CAT: NEO-002</span>
             <span>21:05 MIN</span>
           </div>
           <h3 class="font-syne text-lg font-bold uppercase mb-1 group-hover:text-agave transition-colors">Cobre &amp; Ceniza</h3>
-          <p class="text-sm text-muted leading-relaxed mb-3.5">
+          <p class="text-sm text-muted leading-snug mb-2.5">
             Recorded live inside a volcanic basalt cavern outside Oaxaca using solar-powered modular synthesizers.
           </p>
         </div>
 
-        <button onclick="triggerTrackPreview('Cobre & Ceniza', 130.81)" class="w-full py-2 border hairline-border group-hover:border-agave font-mono text-xs uppercase tracking-widest flex items-center justify-center gap-2 hover:bg-agave hover:text-obsidian transition-all">
+        <button onclick="triggerTrackPreview('Cobre & Ceniza', 130.81)" class="w-full py-1.5 border hairline-border group-hover:border-agave font-mono text-xs uppercase tracking-widest flex items-center justify-center gap-2 hover:bg-agave hover:text-obsidian transition-all">
           <span>▶ Audition Frequencies</span>
         </button>
       </article>
 
       <!-- Release 3 -->
-      <article class="group border hairline-border bg-charcoal/40 p-3 flex flex-col justify-between hover:border-agave transition-colors">
+      <article class="group border hairline-border bg-charcoal/40 p-2.5 flex flex-col justify-between hover:border-agave transition-colors">
         <div>
           <!-- Custom Geometric SVG Cover Art 3 -->
-          <div class="aspect-square w-full bg-obsidian border hairline-border mb-3.5 overflow-hidden relative flex items-center justify-center">
+          <div class="aspect-square w-full bg-obsidian border hairline-border mb-2.5 overflow-hidden relative flex items-center justify-center">
             <svg viewBox="0 0 300 300" class="w-full h-full group-hover:scale-105 transition-transform duration-700">
               <rect width="300" height="300" fill="#0A0A0B"/>
               <g stroke="#6B705C" stroke-width="1" fill="none">
@@ -444,17 +444,17 @@
             <span class="absolute top-2 left-2 font-mono text-[10px] bg-obsidian/90 px-2 py-0.5 border hairline-border text-alabaster">SINGLE // 2025</span>
           </div>
 
-          <div class="flex items-center justify-between font-mono text-xs text-muted mb-1">
+          <div class="flex items-center justify-between font-mono text-xs text-muted mb-0.5">
             <span>CAT: NEO-001</span>
             <span>06:42 MIN</span>
           </div>
           <h3 class="font-syne text-lg font-bold uppercase mb-1 group-hover:text-agave transition-colors">Nocturno en Juárez</h3>
-          <p class="text-sm text-muted leading-relaxed mb-3.5">
+          <p class="text-sm text-muted leading-snug mb-2.5">
             An ode to borderland neon nights—requinto arpeggios suspended over dub-techno sub-harmonics.
           </p>
         </div>
 
-        <button onclick="triggerTrackPreview('Nocturno en Juárez', 98)" class="w-full py-2 border hairline-border group-hover:border-agave font-mono text-xs uppercase tracking-widest flex items-center justify-center gap-2 hover:bg-agave hover:text-obsidian transition-all">
+        <button onclick="triggerTrackPreview('Nocturno en Juárez', 98)" class="w-full py-1.5 border hairline-border group-hover:border-agave font-mono text-xs uppercase tracking-widest flex items-center justify-center gap-2 hover:bg-agave hover:text-obsidian transition-all">
           <span>▶ Audition Frequencies</span>
         </button>
       </article>
@@ -462,10 +462,10 @@
   </section>
 
   <!-- SECTION 04: TOUR DATES ("EN VIVO 2026") -->
-  <section id="tour" class="py-12 md:py-16 px-5 md:px-7 max-w-3xl mx-auto border-b hairline-border">
-    <div class="flex flex-col md:flex-row md:items-end justify-between mb-7 gap-3">
+  <section id="tour" class="py-7 md:py-9 px-5 md:px-7 max-w-3xl mx-auto border-b hairline-border">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-4 gap-2">
       <div>
-        <p class="font-mono text-xs uppercase tracking-editorial text-agave mb-1.5">04 // TOUR DATES</p>
+        <p class="font-mono text-xs uppercase tracking-editorial text-agave mb-1">04 // TOUR DATES</p>
         <h2 class="font-syne text-3xl font-bold uppercase tracking-brutal">En Vivo 2026</h2>
       </div>
       <span class="font-mono text-xs text-muted">QUAD-SPEAKER SURROUND TOUR</span>
@@ -473,49 +473,49 @@
 
     <div class="border-t hairline-border divide-y hairline-border">
       <!-- Date Row 1 -->
-      <div class="py-3.5 flex flex-col md:flex-row md:items-center justify-between gap-3 hover:bg-charcoal/40 px-3 transition-colors">
-        <div class="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-7">
+      <div class="py-2 flex flex-col md:flex-row md:items-center justify-between gap-2 hover:bg-charcoal/40 px-2.5 transition-colors">
+        <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
           <span class="font-mono text-sm text-agave w-24">OCT 14, 2026</span>
           <span class="font-syne text-base font-bold uppercase">Ciudad de México, MX</span>
           <span class="font-mono text-xs text-muted">ANAHUACALLI MUSEUM COURTYARD</span>
         </div>
-        <button onclick="openRsvpModal('Ciudad de México — Oct 14')" class="self-start md:self-auto px-3.5 py-1.5 border hairline-border hover:border-agave hover:bg-agave hover:text-obsidian font-mono text-xs uppercase tracking-widest transition-all">
+        <button onclick="openRsvpModal('Ciudad de México — Oct 14')" class="self-start md:self-auto px-3 py-1 border hairline-border hover:border-agave hover:bg-agave hover:text-obsidian font-mono text-xs uppercase tracking-widest transition-all">
           Request Access
         </button>
       </div>
 
       <!-- Date Row 2 -->
-      <div class="py-3.5 flex flex-col md:flex-row md:items-center justify-between gap-3 hover:bg-charcoal/40 px-3 transition-colors">
-        <div class="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-7">
+      <div class="py-2 flex flex-col md:flex-row md:items-center justify-between gap-2 hover:bg-charcoal/40 px-2.5 transition-colors">
+        <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
           <span class="font-mono text-sm text-agave w-24">OCT 29, 2026</span>
           <span class="font-syne text-base font-bold uppercase">Los Angeles, US</span>
           <span class="font-mono text-xs text-muted">MASONIC LODGE AT HOLLYWOOD FOREVER</span>
         </div>
-        <button onclick="openRsvpModal('Los Angeles — Oct 29')" class="self-start md:self-auto px-3.5 py-1.5 border hairline-border hover:border-agave hover:bg-agave hover:text-obsidian font-mono text-xs uppercase tracking-widest transition-all">
+        <button onclick="openRsvpModal('Los Angeles — Oct 29')" class="self-start md:self-auto px-3 py-1 border hairline-border hover:border-agave hover:bg-agave hover:text-obsidian font-mono text-xs uppercase tracking-widest transition-all">
           Request Access
         </button>
       </div>
 
       <!-- Date Row 3 -->
-      <div class="py-3.5 flex flex-col md:flex-row md:items-center justify-between gap-3 hover:bg-charcoal/40 px-3 transition-colors">
-        <div class="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-7">
+      <div class="py-2 flex flex-col md:flex-row md:items-center justify-between gap-2 hover:bg-charcoal/40 px-2.5 transition-colors">
+        <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
           <span class="font-mono text-sm text-agave w-24">NOV 12, 2026</span>
           <span class="font-syne text-base font-bold uppercase">Berlin, DE</span>
           <span class="font-mono text-xs text-muted">KRAFTWERK // TRESOR BASEMENT</span>
         </div>
-        <button onclick="openRsvpModal('Berlin — Nov 12')" class="self-start md:self-auto px-3.5 py-1.5 border hairline-border hover:border-agave hover:bg-agave hover:text-obsidian font-mono text-xs uppercase tracking-widest transition-all">
+        <button onclick="openRsvpModal('Berlin — Nov 12')" class="self-start md:self-auto px-3 py-1 border hairline-border hover:border-agave hover:bg-agave hover:text-obsidian font-mono text-xs uppercase tracking-widest transition-all">
           Request Access
         </button>
       </div>
 
       <!-- Date Row 4 -->
-      <div class="py-3.5 flex flex-col md:flex-row md:items-center justify-between gap-3 hover:bg-charcoal/40 px-3 transition-colors">
-        <div class="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-7">
+      <div class="py-2 flex flex-col md:flex-row md:items-center justify-between gap-2 hover:bg-charcoal/40 px-2.5 transition-colors">
+        <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
           <span class="font-mono text-sm text-agave w-24">DEC 04, 2026</span>
           <span class="font-syne text-base font-bold uppercase">Chihuahua, MX</span>
           <span class="font-mono text-xs text-muted">DESIERTO DE SAMALAYUCA (SOLSTICE SET)</span>
         </div>
-        <button onclick="openRsvpModal('Chihuahua — Dec 04')" class="self-start md:self-auto px-3.5 py-1.5 border hairline-border hover:border-agave hover:bg-agave hover:text-obsidian font-mono text-xs uppercase tracking-widest transition-all">
+        <button onclick="openRsvpModal('Chihuahua — Dec 04')" class="self-start md:self-auto px-3 py-1 border hairline-border hover:border-agave hover:bg-agave hover:text-obsidian font-mono text-xs uppercase tracking-widest transition-all">
           Request Access
         </button>
       </div>
@@ -523,10 +523,10 @@
   </section>
 
   <!-- SECTION 05: VIDEOS -->
-  <section id="videos" class="py-12 md:py-16 px-5 md:px-7 max-w-3xl mx-auto border-b hairline-border">
-    <div class="flex flex-col md:flex-row md:items-end justify-between mb-7 gap-3">
+  <section id="videos" class="py-7 md:py-9 px-5 md:px-7 max-w-3xl mx-auto border-b hairline-border">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-4 gap-2">
       <div>
-        <p class="font-mono text-xs uppercase tracking-editorial text-agave mb-1.5">05 // VISUAL TRANSMISSIONS</p>
+        <p class="font-mono text-xs uppercase tracking-editorial text-agave mb-1">05 // VISUAL TRANSMISSIONS</p>
         <h2 class="font-syne text-3xl font-bold uppercase tracking-brutal">Videos</h2>
       </div>
       <a href="https://youtube.com/@graysoncantuuu?si=0gcYZ24cByuTiJdK" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-muted hover:text-agave uppercase transition-colors">
@@ -534,10 +534,10 @@
       </a>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
       <!-- Video 1 -->
-      <a href="https://youtube.com/@graysoncantuuu?si=0gcYZ24cByuTiJdK" target="_blank" rel="noopener noreferrer" class="group border hairline-border bg-charcoal/40 p-3 flex flex-col justify-between hover:border-agave transition-colors">
-        <div class="aspect-video w-full bg-obsidian border hairline-border mb-3 relative overflow-hidden flex items-center justify-center">
+      <a href="https://youtube.com/@graysoncantuuu?si=0gcYZ24cByuTiJdK" target="_blank" rel="noopener noreferrer" class="group border hairline-border bg-charcoal/40 p-2.5 flex flex-col justify-between hover:border-agave transition-colors">
+        <div class="aspect-video w-full bg-obsidian border hairline-border mb-2 relative overflow-hidden flex items-center justify-center">
           <svg viewBox="0 0 400 225" class="w-full h-full group-hover:scale-105 transition-transform duration-700">
             <rect width="400" height="225" fill="#0A0A0B"/>
             <line x1="0" y1="112" x2="400" y2="112" stroke="#F4F1EA" stroke-opacity="0.12" stroke-width="1"/>
@@ -550,13 +550,13 @@
         </div>
         <div>
           <h3 class="font-syne text-base font-bold uppercase group-hover:text-agave transition-colors">Desierto Sintético (Live in Samalayuca)</h3>
-          <p class="font-mono text-[11px] text-muted mt-1">16MM ANALOG // DIRECTED IN CHIHUAHUA</p>
+          <p class="font-mono text-[11px] text-muted mt-0.5">16MM ANALOG // DIRECTED IN CHIHUAHUA</p>
         </div>
       </a>
 
       <!-- Video 2 -->
-      <a href="https://youtube.com/@graysoncantuuu?si=0gcYZ24cByuTiJdK" target="_blank" rel="noopener noreferrer" class="group border hairline-border bg-charcoal/40 p-3 flex flex-col justify-between hover:border-agave transition-colors">
-        <div class="aspect-video w-full bg-obsidian border hairline-border mb-3 relative overflow-hidden flex items-center justify-center">
+      <a href="https://youtube.com/@graysoncantuuu?si=0gcYZ24cByuTiJdK" target="_blank" rel="noopener noreferrer" class="group border hairline-border bg-charcoal/40 p-2.5 flex flex-col justify-between hover:border-agave transition-colors">
+        <div class="aspect-video w-full bg-obsidian border hairline-border mb-2 relative overflow-hidden flex items-center justify-center">
           <svg viewBox="0 0 400 225" class="w-full h-full group-hover:scale-105 transition-transform duration-700">
             <rect width="400" height="225" fill="#0E0E10"/>
             <rect x="90" y="38" width="220" height="149" fill="none" stroke="#6B705C" stroke-width="1"/>
@@ -568,27 +568,27 @@
         </div>
         <div>
           <h3 class="font-syne text-base font-bold uppercase group-hover:text-agave transition-colors">Cobre &amp; Ceniza — Modular &amp; Requinto</h3>
-          <p class="font-mono text-[11px] text-muted mt-1">ONE-TAKE HARDWARE PERFORMANCE</p>
+          <p class="font-mono text-[11px] text-muted mt-0.5">ONE-TAKE HARDWARE PERFORMANCE</p>
         </div>
       </a>
     </div>
   </section>
 
   <!-- SECTION 06: STORE -->
-  <section id="store" class="py-12 md:py-16 px-5 md:px-7 max-w-3xl mx-auto">
-    <div class="flex flex-col md:flex-row md:items-end justify-between mb-7 gap-3">
+  <section id="store" class="py-7 md:py-9 px-5 md:px-7 max-w-3xl mx-auto">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-4 gap-2">
       <div>
-        <p class="font-mono text-xs uppercase tracking-editorial text-agave mb-1.5">06 // OBJECTS &amp; APPAREL</p>
+        <p class="font-mono text-xs uppercase tracking-editorial text-agave mb-1">06 // OBJECTS &amp; APPAREL</p>
         <h2 class="font-syne text-3xl font-bold uppercase tracking-brutal">Store</h2>
       </div>
       <span class="font-mono text-xs text-muted">LIMITED CAPSULE // WORLDWIDE DISPATCH</span>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
       <!-- Store Item 1 -->
-      <div class="group border hairline-border bg-charcoal/40 p-3 flex flex-col justify-between hover:border-agave transition-colors">
+      <div class="group border hairline-border bg-charcoal/40 p-2.5 flex flex-col justify-between hover:border-agave transition-colors">
         <div>
-          <div class="aspect-square w-full bg-obsidian border hairline-border mb-3.5 overflow-hidden relative flex items-center justify-center">
+          <div class="aspect-square w-full bg-obsidian border hairline-border mb-2.5 overflow-hidden relative flex items-center justify-center">
             <svg viewBox="0 0 300 300" class="w-full h-full group-hover:scale-105 transition-transform duration-700">
               <rect width="300" height="300" fill="#0A0A0B"/>
               <circle cx="150" cy="150" r="95" fill="#141416" stroke="#F4F1EA" stroke-opacity="0.25" stroke-width="1"/>
@@ -597,24 +597,24 @@
             </svg>
             <span class="absolute top-2 left-2 font-mono text-[10px] bg-obsidian/90 px-2 py-0.5 border hairline-border text-alabaster">VINYL</span>
           </div>
-          <div class="flex items-center justify-between font-mono text-xs text-muted mb-1">
+          <div class="flex items-center justify-between font-mono text-xs text-muted mb-0.5">
             <span>OBJ-01</span>
             <span class="text-alabaster">$38 USD</span>
           </div>
           <h3 class="font-syne text-base font-bold uppercase mb-1">Desierto Sintético 2xLP</h3>
-          <p class="text-sm text-muted leading-relaxed mb-3.5">
+          <p class="text-sm text-muted leading-snug mb-2.5">
             180g smoked obsidian double vinyl with heavyweight gatefold sleeve and lyric monograph.
           </p>
         </div>
-        <button onclick="openRsvpModal('Store Order — Desierto Sintético 2xLP ($38)')" class="w-full py-2 border hairline-border group-hover:border-agave font-mono text-xs uppercase tracking-widest hover:bg-agave hover:text-obsidian transition-all">
+        <button onclick="openRsvpModal('Store Order — Desierto Sintético 2xLP ($38)')" class="w-full py-1.5 border hairline-border group-hover:border-agave font-mono text-xs uppercase tracking-widest hover:bg-agave hover:text-obsidian transition-all">
           Acquire Object
         </button>
       </div>
 
       <!-- Store Item 2 -->
-      <div class="group border hairline-border bg-charcoal/40 p-3 flex flex-col justify-between hover:border-agave transition-colors">
+      <div class="group border hairline-border bg-charcoal/40 p-2.5 flex flex-col justify-between hover:border-agave transition-colors">
         <div>
-          <div class="aspect-square w-full bg-obsidian border hairline-border mb-3.5 overflow-hidden relative flex items-center justify-center">
+          <div class="aspect-square w-full bg-obsidian border hairline-border mb-2.5 overflow-hidden relative flex items-center justify-center">
             <svg viewBox="0 0 300 300" class="w-full h-full group-hover:scale-105 transition-transform duration-700">
               <rect width="300" height="300" fill="#0E0E10"/>
               <path d="M85 85 L125 65 L175 65 L215 85 L235 125 L205 140 L195 115 L195 235 L105 235 L105 115 L95 140 L65 125 Z" fill="#141416" stroke="#F4F1EA" stroke-opacity="0.35" stroke-width="1.2"/>
@@ -622,24 +622,24 @@
             </svg>
             <span class="absolute top-2 left-2 font-mono text-[10px] bg-obsidian/90 px-2 py-0.5 border hairline-border text-alabaster">APPAREL</span>
           </div>
-          <div class="flex items-center justify-between font-mono text-xs text-muted mb-1">
+          <div class="flex items-center justify-between font-mono text-xs text-muted mb-0.5">
             <span>OBJ-02</span>
             <span class="text-alabaster">$65 USD</span>
           </div>
           <h3 class="font-syne text-base font-bold uppercase mb-1">Neo-Mexica Heavy Tee</h3>
-          <p class="text-sm text-muted leading-relaxed mb-3.5">
+          <p class="text-sm text-muted leading-snug mb-2.5">
             480gsm boxy organic cotton in washed obsidian with puff-print Agave Harmonic crest.
           </p>
         </div>
-        <button onclick="openRsvpModal('Store Order — Neo-Mexica Heavy Tee ($65)')" class="w-full py-2 border hairline-border group-hover:border-agave font-mono text-xs uppercase tracking-widest hover:bg-agave hover:text-obsidian transition-all">
+        <button onclick="openRsvpModal('Store Order — Neo-Mexica Heavy Tee ($65)')" class="w-full py-1.5 border hairline-border group-hover:border-agave font-mono text-xs uppercase tracking-widest hover:bg-agave hover:text-obsidian transition-all">
           Acquire Object
         </button>
       </div>
 
       <!-- Store Item 3 -->
-      <div class="group border hairline-border bg-charcoal/40 p-3 flex flex-col justify-between hover:border-agave transition-colors">
+      <div class="group border hairline-border bg-charcoal/40 p-2.5 flex flex-col justify-between hover:border-agave transition-colors">
         <div>
-          <div class="aspect-square w-full bg-obsidian border hairline-border mb-3.5 overflow-hidden relative flex items-center justify-center">
+          <div class="aspect-square w-full bg-obsidian border hairline-border mb-2.5 overflow-hidden relative flex items-center justify-center">
             <svg viewBox="0 0 300 300" class="w-full h-full group-hover:scale-105 transition-transform duration-700">
               <rect width="300" height="300" fill="#0A0A0B"/>
               <rect x="85" y="65" width="130" height="170" fill="none" stroke="#F4F1EA" stroke-opacity="0.35" stroke-width="1"/>
@@ -648,16 +648,16 @@
             </svg>
             <span class="absolute top-2 left-2 font-mono text-[10px] bg-obsidian/90 px-2 py-0.5 border hairline-border text-alabaster">PRINT</span>
           </div>
-          <div class="flex items-center justify-between font-mono text-xs text-muted mb-1">
+          <div class="flex items-center justify-between font-mono text-xs text-muted mb-0.5">
             <span>OBJ-03</span>
             <span class="text-alabaster">$45 USD</span>
           </div>
           <h3 class="font-syne text-base font-bold uppercase mb-1">Agave Schematic Lithograph</h3>
-          <p class="text-sm text-muted leading-relaxed mb-3.5">
+          <p class="text-sm text-muted leading-snug mb-2.5">
             Signed &amp; numbered archival screenprint on 300gsm warm alabaster cotton rag paper.
           </p>
         </div>
-        <button onclick="openRsvpModal('Store Order — Agave Schematic Lithograph ($45)')" class="w-full py-2 border hairline-border group-hover:border-agave font-mono text-xs uppercase tracking-widest hover:bg-agave hover:text-obsidian transition-all">
+        <button onclick="openRsvpModal('Store Order — Agave Schematic Lithograph ($45)')" class="w-full py-1.5 border hairline-border group-hover:border-agave font-mono text-xs uppercase tracking-widest hover:bg-agave hover:text-obsidian transition-all">
           Acquire Object
         </button>
       </div>
@@ -665,11 +665,11 @@
   </section>
 
   <!-- MINIMALIST FOOTER -->
-  <footer class="border-t hairline-border bg-charcoal/30 py-7 px-5 md:px-7">
-    <div class="max-w-3xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+  <footer class="border-t hairline-border bg-charcoal/30 py-5 px-5 md:px-7">
+    <div class="max-w-3xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-3">
       <div>
         <div class="grayson-cursive text-3xl text-alabaster">Grayson</div>
-        <p class="font-mono text-[11px] text-muted tracking-widest mt-1">
+        <p class="font-mono text-[11px] text-muted tracking-widest mt-0.5">
           Sierreño electrónico // all rights reserved © 2026
         </p>
       </div>
