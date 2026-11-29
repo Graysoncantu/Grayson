@@ -80,7 +80,7 @@
 
     /* Topographic Contour Background */
     .topo-pattern {
-      background-image: url("data:image/svg+xml,%3Csvg width='600' height='600' viewBox='0 0 600 600' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%3E%3Cpath d='M0 120 C 150 80, 220 200, 360 150 C 480 110, 520 40, 600 90'/%3E%3Cpath d='M0 240 C 130 290, 260 160, 410 230 C 510 275, 550 200, 600 220'/%3E%3Cpath d='M0 380 C 180 320, 240 460, 390 410 C 490 375, 540 450, 600 420'/%3E%3Cpath d='M0 510 C 140 550, 290 470, 440 530 C 520 560, 560 510, 600 540'/%3E%3Cellipse cx='300' cy='300' rx='220' ry='140' transform='rotate(-18 300 300)'/%3E%3Cellipse cx='300' cy='300' rx='150' ry='85' transform='rotate(-18 300 300)'/%3E%3C/g%3E%3C/svg%3E");
+      background-image: url("data:image/svg+xml,%3Csvg width='600' height='600' viewBox='0 0 600 600' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23F4F1EA' stroke-opacity='0.035' stroke-width='1'%3E%3Cpath d='M0 120 C 150 80, 220 200, 360 150 C 480 110, 520 40, 600 90'/%3E%3Cpath d='M0 240 C 130 290, 260 160, 410 230 C 510 275, 550 200, 600 220'/%3E%3Cpath d='M0 380 C 180 320, 240 460, 390 410 C 490 375, 540 450, 600 420'/%3E%3Cpath d='M0 510 C 140 550, 290 470, 440 530 C 520 560, 560 510, 600 540'/%3E%3Cellipse cx='300' cy='300' rx='220' ry='140' transform='rotate(-18 300 300)'/%3E%3Cellipse cx='300' cy='300' rx='150' ry='85' transform='rotate(-18 300 300)'/%3E%3C/g%3E%3C/svg%3E");
     }
 
     /* Custom Scrollbar */
@@ -139,9 +139,9 @@
         <a href="#store" class="hover:text-alabaster transition-colors">06 / Store</a>
       </nav>
 
-      <button id="navAudioToggle" onclick="toggleAudioEngine()" class="font-mono text-[11px] uppercase tracking-widest px-3.5 py-1.5 border hairline-border hover:border-agave text-alabaster transition-all flex items-center gap-2">
+      <button id="navAudioToggle" onclick="toggleAudioEngine()" class="font-mono text-[11px] tracking-widest px-3.5 py-1.5 border hairline-border hover:border-agave text-alabaster transition-all flex items-center gap-2">
         <span id="navAudioDot" class="w-1.5 h-1.5 rounded-full bg-sage"></span>
-        <span id="navAudioLabel">Sonic Preview</span>
+        <span id="navAudioLabel">Sonic preview</span>
       </button>
     </div>
   </header>
@@ -149,9 +149,9 @@
   <!-- HERO SECTION -->
   <section id="top" class="relative min-h-[70vh] pt-16 pb-8 px-5 md:px-7 flex flex-col justify-between max-w-3xl mx-auto">
     <!-- Top Metadata Bar -->
-    <div class="flex flex-wrap items-center justify-between gap-3 font-mono text-[11px] uppercase tracking-editorial text-muted pt-2.5 border-t hairline-border">
-      <span class="text-agave">GENRE: SIERREÑO ELECTRÓNICO / NEO-MEXICA</span>
-      <span>FREQ: 12-STRING REQUINTO + SUB-808</span>
+    <div class="flex flex-wrap items-center justify-between gap-3 font-mono text-[11px] tracking-editorial text-muted pt-2.5 border-t hairline-border">
+      <span class="text-agave">Genre: sierreño electrónico / neo-mexica</span>
+      <span>Freq: 12-string requinto + sub-808</span>
     </div>
 
     <!-- Centerpiece: Typography + Interactive Geometric Emblem -->
@@ -669,8 +669,8 @@
     <div class="max-w-3xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
       <div>
         <div class="grayson-cursive text-3xl text-alabaster">Grayson</div>
-        <p class="font-mono text-[11px] text-muted uppercase tracking-widest mt-1">
-          SIERREÑO ELECTRÓNICO // ALL RIGHTS RESERVED © 2026
+        <p class="font-mono text-[11px] text-muted tracking-widest mt-1">
+          Sierreño electrónico // all rights reserved © 2026
         </p>
       </div>
 
@@ -967,7 +967,7 @@
 
       if (isPlaying) {
         heroText.textContent = 'Terminate Frequency';
-        navLabel.textContent = 'Live Signal';
+        navLabel.textContent = 'Live signal';
         navDot.classList.remove('bg-sage');
         navDot.classList.add('bg-agave', 'animate-ping');
         statusText.textContent = 'SYNTHESIZING 6/8 SIERREÑO ELECTRÓNICO STREAM...';
@@ -976,7 +976,7 @@
         labIcon.innerHTML = pauseSvg;
       } else {
         heroText.textContent = 'Initialize Frequency';
-        navLabel.textContent = 'Sonic Preview';
+        navLabel.textContent = 'Sonic preview';
         navDot.classList.remove('bg-agave', 'animate-ping');
         navDot.classList.add('bg-sage');
         statusText.textContent = 'ENGINE STANDBY — CLICK PLAY TO SYNTHESIZE';
