@@ -116,9 +116,54 @@
       background-color: #D95D39;
       box-shadow: 0 0 8px #D95D39;
     }
+
+    /* Startup Intro Overlay */
+    #startupLoader {
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    #startupLoader.fade-out {
+      opacity: 0;
+      visibility: hidden;
+    }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes pulseLine {
+      0%, 100% { transform: scaleX(0.35); opacity: 0.4; }
+      50% { transform: scaleX(1); opacity: 1; }
+    }
+    .startup-ring {
+      animation: spinSlow 9s linear infinite;
+      transform-origin: center;
+    }
+    .startup-bar {
+      animation: pulseLine 1.4s ease-in-out infinite;
+    }
   </style>
 </head>
 <body class="topo-pattern antialiased selection:bg-agave selection:text-alabaster">
+  <!-- Startup Animation Overlay -->
+  <div id="startupLoader" class="fixed inset-0 z-50 bg-obsidian flex flex-col items-center justify-center px-6">
+    <div class="relative w-32 h-32 flex items-center justify-center mb-4">
+      <svg viewBox="0 0 120 120" class="w-full h-full">
+        <circle cx="60" cy="60" r="52" fill="none" stroke="rgba(244,241,234,0.14)" stroke-width="1" />
+        <g class="startup-ring">
+          <circle cx="60" cy="60" r="40" fill="none" stroke="#D95D39" stroke-width="1.2" stroke-dasharray="10 8" />
+          <line x1="60" y1="12" x2="60" y2="108" stroke="rgba(244,241,234,0.28)" stroke-width="0.8" />
+          <line x1="12" y1="60" x2="108" y2="60" stroke="rgba(244,241,234,0.28)" stroke-width="0.8" />
+        </g>
+        <circle cx="60" cy="60" r="5" fill="#D95D39" />
+      </svg>
+    </div>
+
+    <div class="grayson-cursive text-6xl text-alabaster leading-none mb-2">Grayson</div>
+    <div class="font-mono text-[10px] uppercase tracking-editorial text-muted mb-3">INITIALIZING FREQUENCY</div>
+    <div class="w-36 h-[1px] bg-alabaster/15 overflow-hidden">
+      <div class="w-full h-full bg-agave startup-bar"></div>
+    </div>
+  </div>
+
   <!-- Analog Grain Overlay -->
   <div class="film-grain"></div>
 
@@ -720,6 +765,16 @@
 
   <!-- INTERACTIVE GENERATIVE GRAPHICS & WEB AUDIO ENGINE -->
   <script>
+    // ==========================================
+    // 0. STARTUP ANIMATION DISMISSAL
+    // ==========================================
+    window.addEventListener('load', () => {
+      const loader = document.getElementById('startupLoader');
+      setTimeout(() => {
+        loader.classList.add('fade-out');
+      }, 1150);
+    });
+
     // ==========================================
     // 1. INTERACTIVE GEOMETRIC AGAVE CANVAS
     // ==========================================
