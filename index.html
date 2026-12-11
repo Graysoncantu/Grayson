@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Grayson — Nuevo Sonido Mexicano / Multigenre Raíces</title>
+  <title>Grayson</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0A0B'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23F4F1EA' stroke-opacity='0.18' stroke-width='1.5'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23D95D39' stroke-width='2' stroke-dasharray='6 4'/%3E%3Cpolygon points='32,8 35,28 56,32 35,36 32,56 29,36 8,32 29,28' fill='%23F4F1EA' fill-opacity='0.85'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23D95D39'/%3E%3C/svg%3E" />
 
   <!-- Fonts: Syne, Space Grotesk, Space Mono & Alex Brush (Cursive for Grayson) -->
@@ -118,14 +118,14 @@
       box-shadow: 0 0 8px #D95D39;
     }
 
-    /* Cinematic Startup Intro Overlay */
+    /* Cinematic Pure-Visual Startup Overlay */
     #startupLoader {
-      transition: opacity 1.15s cubic-bezier(0.22, 1, 0.36, 1), visibility 1.15s cubic-bezier(0.22, 1, 0.36, 1), transform 1.15s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: opacity 1.3s cubic-bezier(0.22, 1, 0.36, 1), visibility 1.3s cubic-bezier(0.22, 1, 0.36, 1), transform 1.3s cubic-bezier(0.22, 1, 0.36, 1);
     }
     #startupLoader.fade-out {
       opacity: 0;
       visibility: hidden;
-      transform: scale(1.03);
+      transform: scale(1.04);
     }
     @keyframes spinSlow {
       from { transform: rotate(0deg); }
@@ -136,92 +136,81 @@
       to { transform: rotate(0deg); }
     }
     @keyframes coreBreath {
-      0%, 100% { transform: scale(0.92); opacity: 0.75; }
-      50% { transform: scale(1.18); opacity: 1; }
+      0%, 100% { transform: scale(0.88); opacity: 0.7; }
+      50% { transform: scale(1.25); opacity: 1; }
     }
     @keyframes signatureReveal {
-      0% { opacity: 0; transform: translateY(10px) scale(0.96); filter: blur(4px); }
+      0% { opacity: 0; transform: translateY(12px) scale(0.95); filter: blur(6px); }
       100% { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
     }
     @keyframes progressSweep {
       0% { width: 0%; }
-      30% { width: 34%; }
-      65% { width: 72%; }
+      25% { width: 28%; }
+      55% { width: 64%; }
+      85% { width: 91%; }
       100% { width: 100%; }
     }
     .startup-ring {
-      animation: spinSlow 11s linear infinite;
+      animation: spinSlow 14s linear infinite;
       transform-origin: center;
     }
     .startup-ring-rev {
-      animation: spinReverse 16s linear infinite;
+      animation: spinReverse 20s linear infinite;
       transform-origin: center;
     }
     .startup-core {
-      animation: coreBreath 2.4s ease-in-out infinite;
+      animation: coreBreath 2.8s ease-in-out infinite;
       transform-origin: center;
     }
     .startup-signature {
-      animation: signatureReveal 1.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      animation: signatureReveal 1.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
     .startup-progress {
-      animation: progressSweep 4.3s cubic-bezier(0.25, 0.8, 0.25, 1) forwards;
+      animation: progressSweep 6.5s cubic-bezier(0.25, 0.8, 0.25, 1) forwards;
     }
   </style>
 </head>
 <body class="topo-pattern antialiased selection:bg-agave selection:text-alabaster">
-  <!-- Cinematic Startup Animation Overlay -->
+  <!-- Pure-Visual Cinematic Startup Animation Overlay (No Words) -->
   <div id="startupLoader" class="fixed inset-0 z-50 bg-obsidian flex flex-col items-center justify-center px-6 select-none">
-    <!-- Top Framing Coordinates -->
-    <div class="absolute top-6 left-6 right-6 flex items-center justify-between font-mono text-[10px] uppercase tracking-editorial text-muted/70">
-      <span>[ 28.6353° N, 106.0889° W ]</span>
-      <span class="text-agave">RAÍCES MEXICANAS</span>
-    </div>
+    <!-- Minimalist Geometric Corner Reticles -->
+    <div class="absolute top-6 left-6 w-4 h-4 border-t border-l border-alabaster/25"></div>
+    <div class="absolute top-6 right-6 w-4 h-4 border-t border-r border-agave/60"></div>
+    <div class="absolute bottom-6 left-6 w-4 h-4 border-b border-l border-agave/60"></div>
+    <div class="absolute bottom-6 right-6 w-4 h-4 border-b border-r border-alabaster/25"></div>
 
     <!-- Sacred Agave & Obsidian Geometric Emblem -->
-    <div class="relative w-40 h-40 flex items-center justify-center mb-5">
-      <div class="absolute inset-4 rounded-full bg-agave/10 blur-xl"></div>
-      <svg viewBox="0 0 140 140" class="w-full h-full relative z-10">
+    <div class="relative w-48 h-48 flex items-center justify-center mb-6">
+      <div class="absolute inset-4 rounded-full bg-agave/15 blur-2xl"></div>
+      <svg viewBox="0 0 160 160" class="w-full h-full relative z-10">
         <!-- Outer precision circle -->
-        <circle cx="70" cy="70" r="62" fill="none" stroke="rgba(244,241,234,0.12)" stroke-width="1" />
+        <circle cx="80" cy="80" r="72" fill="none" stroke="rgba(244,241,234,0.12)" stroke-width="1" />
         <!-- Counter-rotating sage ring -->
         <g class="startup-ring-rev">
-          <circle cx="70" cy="70" r="54" fill="none" stroke="rgba(107,112,92,0.55)" stroke-width="1" stroke-dasharray="3 7" />
+          <circle cx="80" cy="80" r="63" fill="none" stroke="rgba(107,112,92,0.55)" stroke-width="1.1" stroke-dasharray="3 7" />
+          <circle cx="80" cy="17" r="2.2" fill="#6B705C" />
+          <circle cx="80" cy="143" r="2.2" fill="#6B705C" />
         </g>
         <!-- Rotating agave compass & crosshairs -->
         <g class="startup-ring">
-          <circle cx="70" cy="70" r="45" fill="none" stroke="#D95D39" stroke-width="1.3" stroke-dasharray="14 8" />
-          <polygon points="70,16 74,66 124,70 74,74 70,124 66,74 16,70 66,66" fill="none" stroke="rgba(244,241,234,0.38)" stroke-width="0.9" />
-          <line x1="70" y1="10" x2="70" y2="130" stroke="rgba(244,241,234,0.18)" stroke-width="0.7" />
-          <line x1="10" y1="70" x2="130" y2="70" stroke="rgba(244,241,234,0.18)" stroke-width="0.7" />
+          <circle cx="80" cy="80" r="52" fill="none" stroke="#D95D39" stroke-width="1.4" stroke-dasharray="16 8" />
+          <polygon points="80,18 85,75 142,80 85,85 80,142 75,85 18,80 75,75" fill="none" stroke="rgba(244,241,234,0.42)" stroke-width="1" />
+          <polygon points="36,36 80,74 124,36 86,80 124,124 80,86 36,124 74,80" fill="none" stroke="rgba(217,93,57,0.45)" stroke-width="0.8" />
+          <line x1="80" y1="10" x2="80" y2="150" stroke="rgba(244,241,234,0.18)" stroke-width="0.7" />
+          <line x1="10" y1="80" x2="150" y2="80" stroke="rgba(244,241,234,0.18)" stroke-width="0.7" />
         </g>
         <!-- Inner ring & breathing core -->
-        <circle cx="70" cy="70" r="18" fill="none" stroke="rgba(244,241,234,0.22)" stroke-width="0.9" />
-        <circle cx="70" cy="70" r="6" fill="#D95D39" class="startup-core" />
+        <circle cx="80" cy="80" r="21" fill="none" stroke="rgba(244,241,234,0.25)" stroke-width="1" />
+        <circle cx="80" cy="80" r="7" fill="#D95D39" class="startup-core" />
       </svg>
     </div>
 
-    <!-- Artist Signature & Live Calibration Status -->
-    <div class="grayson-cursive text-7xl text-alabaster leading-none mb-3 startup-signature">Grayson</div>
-    <div id="startupStageText" class="font-mono text-[10px] uppercase tracking-editorial text-agave mb-3.5 transition-opacity duration-300">
-      01 // INITIALIZING RAÍCES MEXICANAS
-    </div>
+    <!-- Artist Signature -->
+    <div class="grayson-cursive text-7xl text-alabaster leading-none mb-5 startup-signature">Grayson</div>
 
-    <!-- Smooth 4.3s Progress Bar & Counter -->
-    <div class="w-48 space-y-1.5">
-      <div class="w-full h-[2px] bg-alabaster/15 overflow-hidden">
-        <div class="h-full bg-agave startup-progress"></div>
-      </div>
-      <div class="flex justify-between font-mono text-[9px] uppercase tracking-widest text-muted">
-        <span>NUEVO SONIDO</span>
-        <span id="startupPercent">00%</span>
-      </div>
-    </div>
-
-    <!-- Bottom Framing Coordinates -->
-    <div class="absolute bottom-6 left-6 right-6 flex items-center justify-between font-mono text-[10px] uppercase tracking-editorial text-muted/70">
-      <span>SIERREÑO • CUMBIA • BOLERO • CLUB</span>
-      <span>EST. 2026</span>
+    <!-- Clean Minimalist Progress Line (No Text) -->
+    <div class="w-44 h-[2px] bg-alabaster/15 overflow-hidden">
+      <div class="h-full bg-agave startup-progress"></div>
     </div>
   </div>
 
@@ -455,7 +444,7 @@
 
   <!-- SECTION 03: DISCOGRAPHY -->
   <section id="discography" class="py-12 md:py-16 px-5 md:px-7 max-w-3xl mx-auto border-b hairline-border">
-    <div class="flex flex-col md:flex-row md:items-end justify-between mb-7 gap-3">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-3">
       <div>
         <p class="font-mono text-xs uppercase tracking-editorial text-agave mb-1.5">03 // ARCHIVE &amp; RELEASES</p>
         <h2 class="font-syne text-3xl font-bold uppercase tracking-brutal">Selected Works</h2>
@@ -463,104 +452,144 @@
       <p class="font-mono text-xs text-muted uppercase">PRESSED ON 180G SMOKED OBSIDIAN VINYL</p>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 max-w-xl mx-auto">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-3 max-w-md mx-auto">
       <!-- Release 1 -->
-      <article class="group border hairline-border bg-charcoal/40 p-2.5 flex flex-col justify-between hover:border-agave transition-colors">
+      <article class="group border hairline-border bg-charcoal/40 p-2 flex flex-col justify-between hover:border-agave transition-colors">
         <div>
-          <!-- Custom Geometric SVG Cover Art 1 -->
-          <div class="aspect-square w-full bg-obsidian border hairline-border mb-2.5 overflow-hidden relative flex items-center justify-center">
-            <svg viewBox="0 0 300 300" class="w-full h-full group-hover:scale-105 transition-transform duration-700">
+          <div class="aspect-square w-full bg-obsidian border hairline-border mb-2 overflow-hidden relative">
+            <!-- Custom Bespoke Artwork: Desierto Sintético (Aztec Solar Eclipse & Desert Dunes) -->
+            <svg viewBox="0 0 300 300" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="sunGlow1" cx="50%" cy="44%" r="48%">
+                  <stop offset="0%" stop-color="#D95D39" stop-opacity="0.9"/>
+                  <stop offset="50%" stop-color="#D95D39" stop-opacity="0.22"/>
+                  <stop offset="100%" stop-color="#0A0A0B" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="duneGrad1" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#1E1816"/>
+                  <stop offset="100%" stop-color="#0A0A0B"/>
+                </linearGradient>
+              </defs>
               <rect width="300" height="300" fill="#0A0A0B"/>
-              <circle cx="150" cy="150" r="110" fill="none" stroke="#F4F1EA" stroke-opacity="0.15" stroke-width="1"/>
-              <circle cx="150" cy="150" r="75" fill="none" stroke="#D95D39" stroke-width="1.5"/>
-              <polygon points="150,40 245,205 55,205" fill="none" stroke="#F4F1EA" stroke-opacity="0.6" stroke-width="1"/>
-              <line x1="150" y1="20" x2="150" y2="280" stroke="#6B705C" stroke-width="1" stroke-dasharray="4 4"/>
-              <circle cx="150" cy="150" r="14" fill="#D95D39"/>
+              <circle cx="150" cy="132" r="135" fill="url(#sunGlow1)"/>
+              <!-- Orbital harmonic rings -->
+              <circle cx="150" cy="132" r="92" fill="none" stroke="#F4F1EA" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="3 5"/>
+              <circle cx="150" cy="132" r="68" fill="none" stroke="#D95D39" stroke-opacity="0.65" stroke-width="1.2"/>
+              <!-- Geometric Agave / Sun Rays -->
+              <polygon points="150,42 156,124 238,132 156,140 150,222 144,140 62,132 144,124" fill="none" stroke="#F4F1EA" stroke-opacity="0.55" stroke-width="1"/>
+              <polygon points="94,76 146,126 206,76 156,132 206,188 150,138 94,188 144,132" fill="none" stroke="#D95D39" stroke-opacity="0.7" stroke-width="0.9"/>
+              <!-- Eclipse Core -->
+              <circle cx="150" cy="132" r="26" fill="#0A0A0B" stroke="#D95D39" stroke-width="2"/>
+              <circle cx="150" cy="132" r="6" fill="#F4F1EA"/>
+              <!-- Synthetic Dune Horizon -->
+              <path d="M0 218 Q 85 182 175 212 T 300 198 L 300 300 L 0 300 Z" fill="url(#duneGrad1)" stroke="#D95D39" stroke-opacity="0.45" stroke-width="1"/>
+              <path d="M0 245 Q 115 215 210 248 T 300 235 L 300 300 L 0 300 Z" fill="#0A0A0B" stroke="#F4F1EA" stroke-opacity="0.16" stroke-width="1"/>
+              <line x1="0" y1="270" x2="300" y2="270" stroke="#6B705C" stroke-opacity="0.35" stroke-width="0.8"/>
             </svg>
             <span class="absolute top-1.5 left-1.5 font-mono text-[9px] bg-obsidian/90 px-1.5 py-0.5 border hairline-border text-alabaster">LP // 2026</span>
           </div>
 
-          <div class="flex items-center justify-between font-mono text-[10px] text-muted mb-1">
+          <div class="flex items-center justify-between font-mono text-[9px] text-muted mb-0.5">
             <span>CAT: NEO-003</span>
             <span>44:18 MIN</span>
           </div>
-          <h3 class="font-syne text-sm font-bold uppercase mb-1 group-hover:text-agave transition-colors">Desierto Sintético</h3>
-          <p class="text-xs text-muted leading-snug mb-3">
+          <h3 class="font-syne text-xs font-bold uppercase mb-1 group-hover:text-agave transition-colors">Desierto Sintético</h3>
+          <p class="text-[11px] text-muted leading-snug mb-2.5">
             11-track multigenre manifesto uniting Mexican acoustic roots with cumbia, bolero, and futuristic basslines.
           </p>
         </div>
 
-        <button onclick="triggerTrackPreview('Desierto Sintético', 110)" class="w-full py-1.5 border hairline-border group-hover:border-agave font-mono text-[10px] uppercase tracking-widest flex items-center justify-center gap-1.5 hover:bg-agave hover:text-obsidian transition-all">
+        <button onclick="triggerTrackPreview('Desierto Sintético', 110)" class="w-full py-1.5 border hairline-border group-hover:border-agave font-mono text-[9px] uppercase tracking-widest flex items-center justify-center gap-1 hover:bg-agave hover:text-obsidian transition-all">
           <span>▶ Audition Frequencies</span>
         </button>
       </article>
 
       <!-- Release 2 -->
-      <article class="group border hairline-border bg-charcoal/40 p-2.5 flex flex-col justify-between hover:border-agave transition-colors">
+      <article class="group border hairline-border bg-charcoal/40 p-2 flex flex-col justify-between hover:border-agave transition-colors">
         <div>
-          <!-- Custom Geometric SVG Cover Art 2 -->
-          <div class="aspect-square w-full bg-obsidian border hairline-border mb-2.5 overflow-hidden relative flex items-center justify-center">
-            <svg viewBox="0 0 300 300" class="w-full h-full group-hover:scale-105 transition-transform duration-700">
-              <rect width="300" height="300" fill="#0E0E10"/>
-              <g stroke="#F4F1EA" stroke-opacity="0.2" stroke-width="1" fill="none">
-                <rect x="45" y="45" width="210" height="210"/>
-                <rect x="75" y="75" width="150" height="150" transform="rotate(15 150 150)"/>
-                <rect x="105" y="105" width="90" height="90" transform="rotate(30 150 150)"/>
-              </g>
-              <path d="M 30 150 Q 150 60 270 150 Q 150 240 30 150 Z" fill="none" stroke="#D95D39" stroke-width="1.5"/>
-              <circle cx="150" cy="150" r="6" fill="#F4F1EA"/>
+          <div class="aspect-square w-full bg-obsidian border hairline-border mb-2 overflow-hidden relative">
+            <!-- Custom Bespoke Artwork: Cobre & Ceniza (Volcanic Basalt Prism & Molten Copper Core) -->
+            <svg viewBox="0 0 300 300" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="emberGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#D95D39" stop-opacity="0.85"/>
+                  <stop offset="65%" stop-color="#6B705C" stop-opacity="0.18"/>
+                  <stop offset="100%" stop-color="#0A0A0B" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <rect width="300" height="300" fill="#0B0B0D"/>
+              <circle cx="150" cy="150" r="140" fill="url(#emberGlow)"/>
+              <!-- Concentric Basalt Hexagonal Cavern Layers -->
+              <polygon points="150,24 259,87 259,213 150,276 41,213 41,87" fill="none" stroke="#F4F1EA" stroke-opacity="0.16" stroke-width="1"/>
+              <polygon points="150,52 235,101 235,199 150,248 65,199 65,101" fill="none" stroke="#6B705C" stroke-opacity="0.55" stroke-width="1.2"/>
+              <polygon points="150,80 211,115 211,185 150,220 89,185 89,115" fill="#121113" stroke="#D95D39" stroke-width="1.5"/>
+              <!-- Geometric Soundwave & Copper Conduit -->
+              <line x1="150" y1="24" x2="150" y2="276" stroke="#D95D39" stroke-opacity="0.45" stroke-width="1"/>
+              <line x1="41" y1="150" x2="259" y2="150" stroke="#F4F1EA" stroke-opacity="0.22" stroke-width="1"/>
+              <polygon points="150,104 190,150 150,196 110,150" fill="none" stroke="#F4F1EA" stroke-opacity="0.8" stroke-width="1.2"/>
+              <circle cx="150" cy="150" r="14" fill="#D95D39"/>
+              <circle cx="150" cy="150" r="5" fill="#0A0A0B"/>
             </svg>
             <span class="absolute top-1.5 left-1.5 font-mono text-[9px] bg-obsidian/90 px-1.5 py-0.5 border hairline-border text-alabaster">EP // 2025</span>
           </div>
 
-          <div class="flex items-center justify-between font-mono text-[10px] text-muted mb-1">
+          <div class="flex items-center justify-between font-mono text-[9px] text-muted mb-0.5">
             <span>CAT: NEO-002</span>
             <span>21:05 MIN</span>
           </div>
-          <h3 class="font-syne text-sm font-bold uppercase mb-1 group-hover:text-agave transition-colors">Cobre &amp; Ceniza</h3>
-          <p class="text-xs text-muted leading-snug mb-3">
+          <h3 class="font-syne text-xs font-bold uppercase mb-1 group-hover:text-agave transition-colors">Cobre &amp; Ceniza</h3>
+          <p class="text-[11px] text-muted leading-snug mb-2.5">
             Recorded live inside a volcanic basalt cavern outside Oaxaca using solar-powered modular synthesizers.
           </p>
         </div>
 
-        <button onclick="triggerTrackPreview('Cobre & Ceniza', 130.81)" class="w-full py-1.5 border hairline-border group-hover:border-agave font-mono text-[10px] uppercase tracking-widest flex items-center justify-center gap-1.5 hover:bg-agave hover:text-obsidian transition-all">
+        <button onclick="triggerTrackPreview('Cobre & Ceniza', 130.81)" class="w-full py-1.5 border hairline-border group-hover:border-agave font-mono text-[9px] uppercase tracking-widest flex items-center justify-center gap-1 hover:bg-agave hover:text-obsidian transition-all">
           <span>▶ Audition Frequencies</span>
         </button>
       </article>
 
       <!-- Release 3 -->
-      <article class="group border hairline-border bg-charcoal/40 p-2.5 flex flex-col justify-between hover:border-agave transition-colors">
+      <article class="group border hairline-border bg-charcoal/40 p-2 flex flex-col justify-between hover:border-agave transition-colors">
         <div>
-          <!-- Custom Geometric SVG Cover Art 3 -->
-          <div class="aspect-square w-full bg-obsidian border hairline-border mb-2.5 overflow-hidden relative flex items-center justify-center">
-            <svg viewBox="0 0 300 300" class="w-full h-full group-hover:scale-105 transition-transform duration-700">
-              <rect width="300" height="300" fill="#0A0A0B"/>
-              <g stroke="#6B705C" stroke-width="1" fill="none">
-                <line x1="40" y1="60" x2="260" y2="60"/>
-                <line x1="40" y1="90" x2="260" y2="90"/>
-                <line x1="40" y1="120" x2="260" y2="120"/>
-                <line x1="40" y1="150" x2="260" y2="150"/>
-                <line x1="40" y1="180" x2="260" y2="180"/>
-                <line x1="40" y1="210" x2="260" y2="210"/>
-                <line x1="40" y1="240" x2="260" y2="240"/>
-              </g>
-              <circle cx="150" cy="150" r="65" fill="#0A0A0B" stroke="#D95D39" stroke-width="2"/>
-              <path d="M150 85 L150 215 M85 150 L215 150" stroke="#F4F1EA" stroke-width="1"/>
+          <div class="aspect-square w-full bg-obsidian border hairline-border mb-2 overflow-hidden relative">
+            <!-- Custom Bespoke Artwork: Nocturno en Juárez (Borderland Neon Perspective & Requinto Strings) -->
+            <svg viewBox="0 0 300 300" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="neonHorizon" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#0A0A0B"/>
+                  <stop offset="52%" stop-color="#26130E"/>
+                  <stop offset="100%" stop-color="#0A0A0B"/>
+                </linearGradient>
+              </defs>
+              <rect width="300" height="300" fill="url(#neonHorizon)"/>
+              <!-- Perspective Neon Highway Grid -->
+              <line x1="0" y1="155" x2="300" y2="155" stroke="#D95D39" stroke-width="1.5"/>
+              <line x1="150" y1="155" x2="10" y2="300" stroke="#D95D39" stroke-opacity="0.55" stroke-width="1"/>
+              <line x1="150" y1="155" x2="85" y2="300" stroke="#F4F1EA" stroke-opacity="0.22" stroke-width="1"/>
+              <line x1="150" y1="155" x2="215" y2="300" stroke="#F4F1EA" stroke-opacity="0.22" stroke-width="1"/>
+              <line x1="150" y1="155" x2="290" y2="300" stroke="#D95D39" stroke-opacity="0.55" stroke-width="1"/>
+              <line x1="0" y1="185" x2="300" y2="185" stroke="#F4F1EA" stroke-opacity="0.14" stroke-width="1"/>
+              <line x1="0" y1="225" x2="300" y2="225" stroke="#F4F1EA" stroke-opacity="0.18" stroke-width="1"/>
+              <line x1="0" y1="270" x2="300" y2="270" stroke="#D95D39" stroke-opacity="0.35" stroke-width="1"/>
+              <!-- Nocturnal Moon & Soundwave Monolith -->
+              <circle cx="150" cy="102" r="46" fill="#0A0A0B" stroke="#F4F1EA" stroke-opacity="0.7" stroke-width="1.2"/>
+              <circle cx="150" cy="102" r="32" fill="none" stroke="#D95D39" stroke-width="1.8" stroke-dasharray="8 4"/>
+              <path d="M55 102 L110 102 L124 72 L138 132 L150 56 L162 138 L176 82 L190 102 L245 102" fill="none" stroke="#D95D39" stroke-width="1.6"/>
             </svg>
             <span class="absolute top-1.5 left-1.5 font-mono text-[9px] bg-obsidian/90 px-1.5 py-0.5 border hairline-border text-alabaster">SINGLE // 2025</span>
           </div>
 
-          <div class="flex items-center justify-between font-mono text-[10px] text-muted mb-1">
+          <div class="flex items-center justify-between font-mono text-[9px] text-muted mb-0.5">
             <span>CAT: NEO-001</span>
             <span>06:42 MIN</span>
           </div>
-          <h3 class="font-syne text-sm font-bold uppercase mb-1 group-hover:text-agave transition-colors">Nocturno en Juárez</h3>
-          <p class="text-xs text-muted leading-snug mb-3">
+          <h3 class="font-syne text-xs font-bold uppercase mb-1 group-hover:text-agave transition-colors">Nocturno en Juárez</h3>
+          <p class="text-[11px] text-muted leading-snug mb-2.5">
             An ode to borderland neon nights—requinto arpeggios suspended over dub-techno sub-harmonics.
           </p>
         </div>
 
-        <button onclick="triggerTrackPreview('Nocturno en Juárez', 98)" class="w-full py-1.5 border hairline-border group-hover:border-agave font-mono text-[10px] uppercase tracking-widest flex items-center justify-center gap-1.5 hover:bg-agave hover:text-obsidian transition-all">
+        <button onclick="triggerTrackPreview('Nocturno en Juárez', 98)" class="w-full py-1.5 border hairline-border group-hover:border-agave font-mono text-[9px] uppercase tracking-widest flex items-center justify-center gap-1 hover:bg-agave hover:text-obsidian transition-all">
           <span>▶ Audition Frequencies</span>
         </button>
       </article>
@@ -630,7 +659,7 @@
 
   <!-- SECTION 05: VIDEOS -->
   <section id="videos" class="py-12 md:py-16 px-5 md:px-7 max-w-3xl mx-auto border-b hairline-border">
-    <div class="flex flex-col md:flex-row md:items-end justify-between mb-7 gap-3">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-3">
       <div>
         <p class="font-mono text-xs uppercase tracking-editorial text-agave mb-1.5">05 // VISUAL TRANSMISSIONS</p>
         <h2 class="font-syne text-3xl font-bold uppercase tracking-brutal">Videos</h2>
@@ -640,41 +669,70 @@
       </a>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 max-w-lg mx-auto">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-3 max-w-sm mx-auto">
       <!-- Video 1 -->
-      <a href="https://youtube.com/@graysoncantuuu?si=0gcYZ24cByuTiJdK" target="_blank" rel="noopener noreferrer" class="group border hairline-border bg-charcoal/40 p-2.5 flex flex-col justify-between hover:border-agave transition-colors">
-        <div class="aspect-video w-full bg-obsidian border hairline-border mb-2 relative overflow-hidden flex items-center justify-center">
-          <svg viewBox="0 0 400 225" class="w-full h-full group-hover:scale-105 transition-transform duration-700">
+      <a href="https://youtube.com/@graysoncantuuu?si=0gcYZ24cByuTiJdK" target="_blank" rel="noopener noreferrer" class="group border hairline-border bg-charcoal/40 p-2 flex flex-col justify-between hover:border-agave transition-colors">
+        <div class="aspect-video w-full bg-obsidian border hairline-border mb-1.5 relative overflow-hidden">
+          <!-- Custom Bespoke Visual: 16mm Samalayuca Desert Dunes & Cinema Reticle -->
+          <svg viewBox="0 0 400 225" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="vidGlow1" cx="50%" cy="46%" r="55%">
+                <stop offset="0%" stop-color="#D95D39" stop-opacity="0.45"/>
+                <stop offset="100%" stop-color="#0A0A0B" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
             <rect width="400" height="225" fill="#0A0A0B"/>
-            <line x1="0" y1="112" x2="400" y2="112" stroke="#F4F1EA" stroke-opacity="0.12" stroke-width="1"/>
-            <line x1="200" y1="0" x2="200" y2="225" stroke="#F4F1EA" stroke-opacity="0.12" stroke-width="1"/>
-            <circle cx="200" cy="112" r="58" fill="none" stroke="#D95D39" stroke-width="1.5"/>
-            <circle cx="200" cy="112" r="24" fill="#D95D39" fill-opacity="0.18"/>
-            <polygon points="194,102 212,112 194,122" fill="#F4F1EA"/>
+            <rect width="400" height="225" fill="url(#vidGlow1)"/>
+            <!-- Starfield -->
+            <circle cx="68" cy="36" r="1.2" fill="#F4F1EA" fill-opacity="0.7"/>
+            <circle cx="132" cy="24" r="1" fill="#F4F1EA" fill-opacity="0.5"/>
+            <circle cx="288" cy="32" r="1.4" fill="#D95D39"/>
+            <circle cx="342" cy="54" r="1.1" fill="#F4F1EA" fill-opacity="0.6"/>
+            <!-- Desert Dunes Silhouette -->
+            <path d="M0 155 Q 115 110 230 148 T 400 132 L 400 225 L 0 225 Z" fill="#171312" stroke="#D95D39" stroke-opacity="0.5" stroke-width="1"/>
+            <path d="M0 182 Q 150 145 280 185 T 400 168 L 400 225 L 0 225 Z" fill="#0A0A0B" stroke="#F4F1EA" stroke-opacity="0.18" stroke-width="1"/>
+            <!-- 16mm Viewfinder Reticle & Play Crest -->
+            <circle cx="200" cy="112" r="34" fill="#0A0A0B" fill-opacity="0.65" stroke="#D95D39" stroke-width="1.4"/>
+            <circle cx="200" cy="112" r="46" fill="none" stroke="#F4F1EA" stroke-opacity="0.22" stroke-width="0.9" stroke-dasharray="4 4"/>
+            <polygon points="194,101 214,112 194,123" fill="#F4F1EA"/>
           </svg>
           <span class="absolute top-1.5 left-1.5 font-mono text-[9px] bg-obsidian/90 px-1.5 py-0.5 border hairline-border text-alabaster">FILM // 04:19</span>
         </div>
         <div>
-          <h3 class="font-syne text-xs font-bold uppercase group-hover:text-agave transition-colors">Desierto Sintético (Live in Samalayuca)</h3>
-          <p class="font-mono text-[10px] text-muted mt-0.5">16MM ANALOG // CHIHUAHUA</p>
+          <h3 class="font-syne text-[11px] font-bold uppercase group-hover:text-agave transition-colors">Desierto Sintético (Live in Samalayuca)</h3>
+          <p class="font-mono text-[9px] text-muted mt-0.5">16MM ANALOG // CHIHUAHUA</p>
         </div>
       </a>
 
       <!-- Video 2 -->
-      <a href="https://youtube.com/@graysoncantuuu?si=0gcYZ24cByuTiJdK" target="_blank" rel="noopener noreferrer" class="group border hairline-border bg-charcoal/40 p-2.5 flex flex-col justify-between hover:border-agave transition-colors">
-        <div class="aspect-video w-full bg-obsidian border hairline-border mb-2 relative overflow-hidden flex items-center justify-center">
-          <svg viewBox="0 0 400 225" class="w-full h-full group-hover:scale-105 transition-transform duration-700">
-            <rect width="400" height="225" fill="#0E0E10"/>
-            <rect x="90" y="38" width="220" height="149" fill="none" stroke="#6B705C" stroke-width="1"/>
-            <rect x="130" y="58" width="140" height="109" fill="none" stroke="#D95D39" stroke-width="1.2"/>
-            <circle cx="200" cy="112" r="24" fill="#D95D39" fill-opacity="0.18"/>
-            <polygon points="194,102 212,112 194,122" fill="#F4F1EA"/>
+      <a href="https://youtube.com/@graysoncantuuu?si=0gcYZ24cByuTiJdK" target="_blank" rel="noopener noreferrer" class="group border hairline-border bg-charcoal/40 p-2 flex flex-col justify-between hover:border-agave transition-colors">
+        <div class="aspect-video w-full bg-obsidian border hairline-border mb-1.5 relative overflow-hidden">
+          <!-- Custom Bespoke Visual: Modular Patch Matrix & 12-String Harmonic Bridge -->
+          <svg viewBox="0 0 400 225" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="225" fill="#0C0C0E"/>
+            <!-- 12-String Horizontal Acoustic Lines -->
+            <g stroke="#F4F1EA" stroke-opacity="0.14" stroke-width="0.8">
+              <line x1="0" y1="45" x2="400" y2="45"/>
+              <line x1="0" y1="68" x2="400" y2="68"/>
+              <line x1="0" y1="91" x2="400" y2="91"/>
+              <line x1="0" y1="134" x2="400" y2="134"/>
+              <line x1="0" y1="157" x2="400" y2="157"/>
+              <line x1="0" y1="180" x2="400" y2="180"/>
+            </g>
+            <!-- Modular Synthesizer Patch Cables -->
+            <path d="M 40 35 C 120 195, 160 195, 200 112" fill="none" stroke="#D95D39" stroke-width="1.6"/>
+            <path d="M 360 190 C 280 30, 240 30, 200 112" fill="none" stroke="#6B705C" stroke-width="1.6"/>
+            <circle cx="40" cy="35" r="4" fill="#D95D39"/>
+            <circle cx="360" cy="190" r="4" fill="#6B705C"/>
+            <!-- Center Viewfinder Play Crest -->
+            <circle cx="200" cy="112" r="34" fill="#0A0A0B" fill-opacity="0.8" stroke="#F4F1EA" stroke-opacity="0.55" stroke-width="1.2"/>
+            <polygon points="194,101 214,112 194,123" fill="#D95D39"/>
           </svg>
           <span class="absolute top-1.5 left-1.5 font-mono text-[9px] bg-obsidian/90 px-1.5 py-0.5 border hairline-border text-alabaster">SESSION // 12:08</span>
         </div>
         <div>
-          <h3 class="font-syne text-xs font-bold uppercase group-hover:text-agave transition-colors">Cobre &amp; Ceniza — Modular &amp; Requinto</h3>
-          <p class="font-mono text-[10px] text-muted mt-0.5">ONE-TAKE HARDWARE SET</p>
+          <h3 class="font-syne text-[11px] font-bold uppercase group-hover:text-agave transition-colors">Cobre &amp; Ceniza — Modular &amp; Requinto</h3>
+          <p class="font-mono text-[9px] text-muted mt-0.5">ONE-TAKE HARDWARE SET</p>
         </div>
       </a>
     </div>
@@ -682,7 +740,7 @@
 
   <!-- SECTION 06: STORE -->
   <section id="store" class="py-12 md:py-16 px-5 md:px-7 max-w-3xl mx-auto">
-    <div class="flex flex-col md:flex-row md:items-end justify-between mb-7 gap-3">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-3">
       <div>
         <p class="font-mono text-xs uppercase tracking-editorial text-agave mb-1.5">06 // OBJECTS &amp; APPAREL</p>
         <h2 class="font-syne text-3xl font-bold uppercase tracking-brutal">Store</h2>
@@ -690,80 +748,117 @@
       <span class="font-mono text-xs text-muted">LIMITED CAPSULE // WORLDWIDE DISPATCH</span>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 max-w-xl mx-auto">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-3 max-w-md mx-auto">
       <!-- Store Item 1 -->
-      <div class="group border hairline-border bg-charcoal/40 p-2.5 flex flex-col justify-between hover:border-agave transition-colors">
+      <div class="group border hairline-border bg-charcoal/40 p-2 flex flex-col justify-between hover:border-agave transition-colors">
         <div>
-          <div class="aspect-square w-full bg-obsidian border hairline-border mb-2.5 overflow-hidden relative flex items-center justify-center">
-            <svg viewBox="0 0 300 300" class="w-full h-full group-hover:scale-105 transition-transform duration-700">
-              <rect width="300" height="300" fill="#0A0A0B"/>
-              <circle cx="150" cy="150" r="95" fill="#141416" stroke="#F4F1EA" stroke-opacity="0.25" stroke-width="1"/>
-              <circle cx="150" cy="150" r="34" fill="#D95D39"/>
-              <circle cx="150" cy="150" r="8" fill="#0A0A0B"/>
+          <div class="aspect-square w-full bg-obsidian border hairline-border mb-2 overflow-hidden relative">
+            <!-- Custom Bespoke Object Visual: Smoked Obsidian Gatefold & 180g Vinyl Disc -->
+            <svg viewBox="0 0 300 300" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="vinylSheen" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#222226"/>
+                  <stop offset="55%" stop-color="#0E0E10"/>
+                  <stop offset="100%" stop-color="#19191D"/>
+                </radialGradient>
+              </defs>
+              <rect width="300" height="300" fill="#09090B"/>
+              <!-- Heavyweight Gatefold Jacket -->
+              <rect x="28" y="42" width="176" height="216" fill="#141416" stroke="#F4F1EA" stroke-opacity="0.28" stroke-width="1"/>
+              <polygon points="116,84 166,184 66,184" fill="none" stroke="#D95D39" stroke-width="1.2"/>
+              <line x1="48" y1="214" x2="184" y2="214" stroke="#6B705C" stroke-width="1"/>
+              <!-- Emerging Smoked Obsidian 180g Vinyl -->
+              <circle cx="192" cy="150" r="88" fill="url(#vinylSheen)" stroke="#F4F1EA" stroke-opacity="0.35" stroke-width="1"/>
+              <circle cx="192" cy="150" r="68" fill="none" stroke="#F4F1EA" stroke-opacity="0.1" stroke-width="0.8"/>
+              <circle cx="192" cy="150" r="50" fill="none" stroke="#F4F1EA" stroke-opacity="0.1" stroke-width="0.8"/>
+              <!-- Terracotta Center Label -->
+              <circle cx="192" cy="150" r="28" fill="#D95D39"/>
+              <circle cx="192" cy="150" r="22" fill="none" stroke="#0A0A0B" stroke-opacity="0.35" stroke-width="0.8"/>
+              <circle cx="192" cy="150" r="6" fill="#0A0A0B"/>
             </svg>
             <span class="absolute top-1.5 left-1.5 font-mono text-[9px] bg-obsidian/90 px-1.5 py-0.5 border hairline-border text-alabaster">VINYL</span>
           </div>
-          <div class="flex items-center justify-between font-mono text-[10px] text-muted mb-1">
+          <div class="flex items-center justify-between font-mono text-[9px] text-muted mb-0.5">
             <span>OBJ-01</span>
             <span class="text-alabaster">$38 USD</span>
           </div>
-          <h3 class="font-syne text-sm font-bold uppercase mb-1">Desierto Sintético 2xLP</h3>
-          <p class="text-xs text-muted leading-snug mb-3">
+          <h3 class="font-syne text-xs font-bold uppercase mb-1">Desierto Sintético 2xLP</h3>
+          <p class="text-[11px] text-muted leading-snug mb-2.5">
             180g smoked obsidian double vinyl with heavyweight gatefold sleeve and lyric monograph.
           </p>
         </div>
-        <button onclick="openRsvpModal('Store Order — Desierto Sintético 2xLP ($38)')" class="w-full py-1.5 border hairline-border group-hover:border-agave font-mono text-[10px] uppercase tracking-widest hover:bg-agave hover:text-obsidian transition-all">
+        <button onclick="openRsvpModal('Store Order — Desierto Sintético 2xLP ($38)')" class="w-full py-1.5 border hairline-border group-hover:border-agave font-mono text-[9px] uppercase tracking-widest hover:bg-agave hover:text-obsidian transition-all">
           Acquire Object
         </button>
       </div>
 
       <!-- Store Item 2 -->
-      <div class="group border hairline-border bg-charcoal/40 p-2.5 flex flex-col justify-between hover:border-agave transition-colors">
+      <div class="group border hairline-border bg-charcoal/40 p-2 flex flex-col justify-between hover:border-agave transition-colors">
         <div>
-          <div class="aspect-square w-full bg-obsidian border hairline-border mb-2.5 overflow-hidden relative flex items-center justify-center">
-            <svg viewBox="0 0 300 300" class="w-full h-full group-hover:scale-105 transition-transform duration-700">
-              <rect width="300" height="300" fill="#0E0E10"/>
-              <path d="M85 85 L125 65 L175 65 L215 85 L235 125 L205 140 L195 115 L195 235 L105 235 L105 115 L95 140 L65 125 Z" fill="#141416" stroke="#F4F1EA" stroke-opacity="0.35" stroke-width="1.2"/>
-              <circle cx="150" cy="145" r="16" fill="none" stroke="#D95D39" stroke-width="1.5"/>
+          <div class="aspect-square w-full bg-obsidian border hairline-border mb-2 overflow-hidden relative">
+            <!-- Custom Bespoke Object Visual: Boxy Heavyweight Tee with Agave Harmonic Back Print -->
+            <svg viewBox="0 0 300 300" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="300" fill="#0B0B0D"/>
+              <!-- Subtle Technical Grid -->
+              <circle cx="150" cy="150" r="118" fill="none" stroke="#F4F1EA" stroke-opacity="0.06" stroke-width="1"/>
+              <!-- Boxy Streetwear Tee Silhouette -->
+              <path d="M112 52 Q150 66 188 52 L252 84 L232 134 L204 120 L204 248 L96 248 L96 120 L68 134 L48 84 Z" fill="#151518" stroke="#F4F1EA" stroke-opacity="0.4" stroke-width="1.3"/>
+              <!-- Collar Ribbing -->
+              <path d="M112 52 Q150 74 188 52" fill="none" stroke="#F4F1EA" stroke-opacity="0.35" stroke-width="1.2"/>
+              <!-- Puff-Print Agave Crest Emblem -->
+              <circle cx="150" cy="148" r="32" fill="none" stroke="#D95D39" stroke-width="1.4" stroke-dasharray="6 4"/>
+              <polygon points="150,118 154,144 180,148 154,152 150,178 146,152 120,148 146,144" fill="#F4F1EA" fill-opacity="0.85"/>
+              <circle cx="150" cy="148" r="5" fill="#D95D39"/>
             </svg>
             <span class="absolute top-1.5 left-1.5 font-mono text-[9px] bg-obsidian/90 px-1.5 py-0.5 border hairline-border text-alabaster">APPAREL</span>
           </div>
-          <div class="flex items-center justify-between font-mono text-[10px] text-muted mb-1">
+          <div class="flex items-center justify-between font-mono text-[9px] text-muted mb-0.5">
             <span>OBJ-02</span>
             <span class="text-alabaster">$65 USD</span>
           </div>
-          <h3 class="font-syne text-sm font-bold uppercase mb-1">Nuevo Sonido Heavy Tee</h3>
-          <p class="text-xs text-muted leading-snug mb-3">
+          <h3 class="font-syne text-xs font-bold uppercase mb-1">Nuevo Sonido Heavy Tee</h3>
+          <p class="text-[11px] text-muted leading-snug mb-2.5">
             480gsm boxy organic cotton in washed obsidian with puff-print Agave Harmonic crest.
           </p>
         </div>
-        <button onclick="openRsvpModal('Store Order — Nuevo Sonido Heavy Tee ($65)')" class="w-full py-1.5 border hairline-border group-hover:border-agave font-mono text-[10px] uppercase tracking-widest hover:bg-agave hover:text-obsidian transition-all">
+        <button onclick="openRsvpModal('Store Order — Nuevo Sonido Heavy Tee ($65)')" class="w-full py-1.5 border hairline-border group-hover:border-agave font-mono text-[9px] uppercase tracking-widest hover:bg-agave hover:text-obsidian transition-all">
           Acquire Object
         </button>
       </div>
 
       <!-- Store Item 3 -->
-      <div class="group border hairline-border bg-charcoal/40 p-2.5 flex flex-col justify-between hover:border-agave transition-colors">
+      <div class="group border hairline-border bg-charcoal/40 p-2 flex flex-col justify-between hover:border-agave transition-colors">
         <div>
-          <div class="aspect-square w-full bg-obsidian border hairline-border mb-2.5 overflow-hidden relative flex items-center justify-center">
-            <svg viewBox="0 0 300 300" class="w-full h-full group-hover:scale-105 transition-transform duration-700">
-              <rect width="300" height="300" fill="#0A0A0B"/>
-              <rect x="85" y="65" width="130" height="170" fill="none" stroke="#F4F1EA" stroke-opacity="0.35" stroke-width="1"/>
-              <polygon points="150,95 195,185 105,185" fill="none" stroke="#D95D39" stroke-width="1.5"/>
-              <line x1="105" y1="205" x2="195" y2="205" stroke="#6B705C" stroke-width="1"/>
+          <div class="aspect-square w-full bg-obsidian border hairline-border mb-2 overflow-hidden relative">
+            <!-- Custom Bespoke Object Visual: Archival Alabaster Cotton Rag Screenprint -->
+            <svg viewBox="0 0 300 300" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="300" fill="#09090B"/>
+              <!-- Archival Alabaster Paper Sheet -->
+              <rect x="64" y="34" width="172" height="232" fill="#F4F1EA" stroke="#D95D39" stroke-width="1"/>
+              <!-- Inner Schematic Frame -->
+              <rect x="78" y="48" width="144" height="176" fill="none" stroke="#0A0A0B" stroke-width="1.2"/>
+              <!-- Sacred Agave Schematic Geometry in Obsidian & Terracotta -->
+              <circle cx="150" cy="136" r="52" fill="none" stroke="#0A0A0B" stroke-width="1"/>
+              <circle cx="150" cy="136" r="36" fill="none" stroke="#D95D39" stroke-width="1.5" stroke-dasharray="5 3"/>
+              <polygon points="150,84 195,164 105,164" fill="none" stroke="#0A0A0B" stroke-width="1.3"/>
+              <polygon points="150,188 195,108 105,108" fill="none" stroke="#6B705C" stroke-width="1"/>
+              <circle cx="150" cy="136" r="8" fill="#D95D39"/>
+              <!-- Edition Marks & Signature Line -->
+              <line x1="78" y1="242" x2="128" y2="242" stroke="#0A0A0B" stroke-width="1"/>
+              <line x1="172" y1="242" x2="222" y2="242" stroke="#D95D39" stroke-width="1.2"/>
             </svg>
             <span class="absolute top-1.5 left-1.5 font-mono text-[9px] bg-obsidian/90 px-1.5 py-0.5 border hairline-border text-alabaster">PRINT</span>
           </div>
-          <div class="flex items-center justify-between font-mono text-[10px] text-muted mb-1">
+          <div class="flex items-center justify-between font-mono text-[9px] text-muted mb-0.5">
             <span>OBJ-03</span>
             <span class="text-alabaster">$45 USD</span>
           </div>
-          <h3 class="font-syne text-sm font-bold uppercase mb-1">Agave Schematic Lithograph</h3>
-          <p class="text-xs text-muted leading-snug mb-3">
+          <h3 class="font-syne text-xs font-bold uppercase mb-1">Agave Schematic Lithograph</h3>
+          <p class="text-[11px] text-muted leading-snug mb-2.5">
             Signed &amp; numbered archival screenprint on 300gsm warm alabaster cotton rag paper.
           </p>
         </div>
-        <button onclick="openRsvpModal('Store Order — Agave Schematic Lithograph ($45)')" class="w-full py-1.5 border hairline-border group-hover:border-agave font-mono text-[10px] uppercase tracking-widest hover:bg-agave hover:text-obsidian transition-all">
+        <button onclick="openRsvpModal('Store Order — Agave Schematic Lithograph ($45)')" class="w-full py-1.5 border hairline-border group-hover:border-agave font-mono text-[9px] uppercase tracking-widest hover:bg-agave hover:text-obsidian transition-all">
           Acquire Object
         </button>
       </div>
@@ -827,41 +922,13 @@
   <!-- INTERACTIVE GENERATIVE GRAPHICS & WEB AUDIO ENGINE -->
   <script>
     // ==========================================
-    // 0. CINEMATIC STARTUP ANIMATION SEQUENCE
+    // 0. EXTENDED PURE-VISUAL STARTUP SEQUENCE
     // ==========================================
     window.addEventListener('load', () => {
       const loader = document.getElementById('startupLoader');
-      const stageText = document.getElementById('startupStageText');
-      const percentEl = document.getElementById('startupPercent');
-
-      const stages = [
-        { time: 0, text: '01 // INITIALIZING RAÍCES MEXICANAS' },
-        { time: 1150, text: '02 // TUNING 12-STRING REQUINTO & BOLERO' },
-        { time: 2300, text: '03 // SYNCING CUMBIA & SONIDERO PULSE' },
-        { time: 3450, text: '04 // UNLOCKING NUEVO SONIDO MULTIGÉNERO' }
-      ];
-
-      stages.forEach((stage) => {
-        setTimeout(() => {
-          if (stageText) stageText.textContent = stage.text;
-        }, stage.time);
-      });
-
-      let progress = 0;
-      const counterTimer = setInterval(() => {
-        progress += 2;
-        if (progress >= 100) {
-          progress = 100;
-          clearInterval(counterTimer);
-        }
-        if (percentEl) {
-          percentEl.textContent = `${progress.toString().padStart(2, '0')}%`;
-        }
-      }, 82);
-
       setTimeout(() => {
         loader.classList.add('fade-out');
-      }, 4500);
+      }, 6800);
     });
 
     // ==========================================
